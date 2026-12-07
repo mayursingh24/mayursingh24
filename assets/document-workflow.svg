@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
+  <title id="title">Mayur Singh — document to data</title>
+  <desc id="desc">A document passes through an OCR scan and becomes structured data, illustrated in ink, paper and teal.</desc>
+  <rect width="1120" height="320" rx="14" fill="#f3f0e8"/>
+  <path d="M0 258H1120" stroke="#d8d5cc"/>
+  <text x="56" y="74" fill="#286c63" font-family="monospace" font-size="13" letter-spacing="2">MAYUR SINGH  /  AI · ML · PYTHON</text>
+  <text x="54" y="145" fill="#202c2a" font-family="Georgia,serif" font-size="48">Documents,</text>
+  <text x="54" y="199" fill="#202c2a" font-family="Georgia,serif" font-size="48">made useful.</text>
+  <text x="57" y="238" fill="#596560" font-family="Arial,sans-serif" font-size="15">OCR · practical GenAI · dependable backend workflows</text>
+  <g transform="translate(659 37)">
+    <rect x="4" y="6" width="150" height="207" rx="5" fill="#dedbd2"/>
+    <path d="M16 0h98l28 28v177H16z" fill="#fffefa" stroke="#9eaaa2" stroke-width="1.5"/>
+    <path d="M114 1v29h28" fill="#eeeae0" stroke="#9eaaa2" stroke-width="1.5"/>
+    <rect x="31" y="51" width="85" height="9" rx="2" fill="#d9e7df"/>
+    <path d="M31 79h96M31 96h78M31 113h90" stroke="#8b9690" stroke-width="3" stroke-linecap="round"/>
+    <rect x="27" y="132" width="98" height="31" rx="3" fill="none" stroke="#358276" stroke-width="2"/>
+    <text x="34" y="152" fill="#286c63" font-family="monospace" font-size="11">RX · 2 items</text>
+    <path d="M31 179h68" stroke="#c2c7bf" stroke-width="3" stroke-linecap="round"/>
+    <path d="M164 106h70m-10-8 10 8-10 8" fill="none" stroke="#286c63" stroke-width="2"/>
+    <rect x="248" y="28" width="178" height="156" rx="7" fill="#263632"/>
+    <text x="266" y="54" fill="#a9c9bc" font-family="monospace" font-size="11">EXTRACTED RECORD</text>
+    <text x="266" y="84" fill="#f3f0e8" font-family="monospace" font-size="12">{</text>
+    <text x="283" y="107" fill="#d6e5dc" font-family="monospace" font-size="11">"name": "…",</text>
+    <text x="283" y="128" fill="#d6e5dc" font-family="monospace" font-size="11">"dose": "…",</text>
+    <text x="283" y="149" fill="#d6e5dc" font-family="monospace" font-size="11">"verified": true</text>
+    <text x="266" y="171" fill="#f3f0e8" font-family="monospace" font-size="12">}</text>
+    <path d="M-4 0v205" stroke="#358276" stroke-width="3" opacity=".7">
+      <animate attributeName="x1" values="-4;152;152;-4" dur="5.8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-4;152;152;-4" dur="5.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="56" y="291" fill="#596560" font-family="monospace" font-size="11" letter-spacing="1">FROM UNSTRUCTURED INPUT TO HUMAN-VERIFIED OUTPUT</text>
+  <circle cx="1063" cy="284" r="5" fill="#358276"/>
+  <text x="1075" y="288" fill="#596560" font-family="monospace" font-size="10">LIVE</text>
+</svg>

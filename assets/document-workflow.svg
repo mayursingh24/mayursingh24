@@ -1,35 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
-  <title id="title">Mayur Singh — document to data</title>
-  <desc id="desc">A document passes through an OCR scan and becomes structured data, illustrated in ink, paper and teal.</desc>
-  <rect width="1120" height="320" rx="14" fill="#f3f0e8"/>
-  <path d="M0 258H1120" stroke="#d8d5cc"/>
-  <text x="56" y="74" fill="#286c63" font-family="monospace" font-size="13" letter-spacing="2">MAYUR SINGH  /  AI · ML · PYTHON</text>
-  <text x="54" y="145" fill="#202c2a" font-family="Georgia,serif" font-size="48">Documents,</text>
-  <text x="54" y="199" fill="#202c2a" font-family="Georgia,serif" font-size="48">made useful.</text>
-  <text x="57" y="238" fill="#596560" font-family="Arial,sans-serif" font-size="15">OCR · practical GenAI · dependable backend workflows</text>
-  <g transform="translate(659 37)">
-    <rect x="4" y="6" width="150" height="207" rx="5" fill="#dedbd2"/>
-    <path d="M16 0h98l28 28v177H16z" fill="#fffefa" stroke="#9eaaa2" stroke-width="1.5"/>
-    <path d="M114 1v29h28" fill="#eeeae0" stroke="#9eaaa2" stroke-width="1.5"/>
-    <rect x="31" y="51" width="85" height="9" rx="2" fill="#d9e7df"/>
-    <path d="M31 79h96M31 96h78M31 113h90" stroke="#8b9690" stroke-width="3" stroke-linecap="round"/>
-    <rect x="27" y="132" width="98" height="31" rx="3" fill="none" stroke="#358276" stroke-width="2"/>
-    <text x="34" y="152" fill="#286c63" font-family="monospace" font-size="11">RX · 2 items</text>
-    <path d="M31 179h68" stroke="#c2c7bf" stroke-width="3" stroke-linecap="round"/>
-    <path d="M164 106h70m-10-8 10 8-10 8" fill="none" stroke="#286c63" stroke-width="2"/>
-    <rect x="248" y="28" width="178" height="156" rx="7" fill="#263632"/>
-    <text x="266" y="54" fill="#a9c9bc" font-family="monospace" font-size="11">EXTRACTED RECORD</text>
-    <text x="266" y="84" fill="#f3f0e8" font-family="monospace" font-size="12">{</text>
-    <text x="283" y="107" fill="#d6e5dc" font-family="monospace" font-size="11">"name": "…",</text>
-    <text x="283" y="128" fill="#d6e5dc" font-family="monospace" font-size="11">"dose": "…",</text>
-    <text x="283" y="149" fill="#d6e5dc" font-family="monospace" font-size="11">"verified": true</text>
-    <text x="266" y="171" fill="#f3f0e8" font-family="monospace" font-size="12">}</text>
-    <path d="M-4 0v205" stroke="#358276" stroke-width="3" opacity=".7">
-      <animate attributeName="x1" values="-4;152;152;-4" dur="5.8s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="-4;152;152;-4" dur="5.8s" repeatCount="indefinite"/>
-    </path>
-  </g>
-  <text x="56" y="291" fill="#596560" font-family="monospace" font-size="11" letter-spacing="1">FROM UNSTRUCTURED INPUT TO HUMAN-VERIFIED OUTPUT</text>
-  <circle cx="1063" cy="284" r="5" fill="#358276"/>
-  <text x="1075" y="288" fill="#596560" font-family="monospace" font-size="10">LIVE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Mayur Singh — from raw documents to verified output</title>
+<desc id="desc">An editorial process diagram: a source document is scanned, fields are reviewed by a person, and checked information becomes a structured record. A restrained scan bar and moving signal dots animate the workflow.</desc>
+<rect width="1200" height="340" fill="#172824"/>
+<path d="M34 38H1166M34 302H1166" stroke="#41534B" stroke-width="1"/>
+<path d="M440 38V302" stroke="#41534B" stroke-width="1"/>
+<rect x="34" y="38" width="5" height="264" fill="#D2764E"/>
+<text x="64" y="76" fill="#91B7A8" font-family="monospace" font-size="12" letter-spacing="2">MAYUR SINGH  /  PYTHON · AI/ML</text>
+<text x="62" y="139" fill="#F1EEE3" font-family="Georgia,serif" font-size="36">From raw input</text>
+<text x="62" y="184" fill="#F1EEE3" font-family="Georgia,serif" font-size="36">to trusted output.</text>
+<path d="M64 211H150" stroke="#D2764E" stroke-width="3"/>
+<text x="64" y="244" fill="#C2CDC3" font-family="Arial,sans-serif" font-size="15">Document AI · OCR · backend systems</text>
+<text x="64" y="277" fill="#91A49A" font-family="monospace" font-size="10" letter-spacing="1">BUILT WITH CONTEXT. CHECKED BY PEOPLE.</text>
+<rect x="440" y="39" width="726" height="262" fill="#F1EEE3"/>
+<text x="486" y="70" fill="#53655C" font-family="monospace" font-size="10" letter-spacing="1">01 / CAPTURE</text>
+<text x="730" y="70" fill="#53655C" font-family="monospace" font-size="10" letter-spacing="1">02 / REVIEW</text>
+<text x="973" y="70" fill="#53655C" font-family="monospace" font-size="10" letter-spacing="1">03 / STRUCTURE</text>
+<!-- source document -->
+<rect x="490" y="91" width="150" height="174" fill="#D9D6CB"/>
+<path d="M500 84H604L630 110V254H500Z" fill="#FFFDF7" stroke="#7E8A80" stroke-width="1.5"/>
+<path d="M604 84V110H630" fill="#E9E5D9" stroke="#7E8A80" stroke-width="1.5"/>
+<text x="516" y="132" fill="#52665D" font-family="monospace" font-size="10" letter-spacing="1">SOURCE PAGE</text>
+<path d="M516 151H609M516 168H596M516 185H604M516 224H578" stroke="#9BA49A" stroke-width="3" stroke-linecap="round"/>
+<rect x="512" y="196" width="101" height="20" fill="#E3EEE7" stroke="#477C6D" stroke-width="1"/>
+<text x="519" y="210" fill="#315C50" font-family="monospace" font-size="9">FIELD · 02</text>
+<rect x="509" y="121" width="112" height="4" fill="#D2764E" opacity=".72">
+  <animate attributeName="y" values="120;236;120" dur="4.8s" repeatCount="indefinite"/>
+</rect>
+<!-- human review -->
+<rect x="720" y="91" width="182" height="174" fill="#FFFDF7" stroke="#7E8A80" stroke-width="1.5"/>
+<text x="739" y="120" fill="#263C34" font-family="Arial,sans-serif" font-size="13" font-weight="bold">Check the fields</text>
+<path d="M740 143l4 4 8-9M740 174l4 4 8-9M740 205l4 4 8-9" fill="none" stroke="#477C6D" stroke-width="2"/>
+<path d="M762 143H878M762 174H861M762 205H869" stroke="#7E8A80" stroke-width="2" stroke-linecap="round"/>
+<rect x="739" y="224" width="144" height="23" fill="#E2EBE4"/>
+<text x="749" y="240" fill="#315C50" font-family="monospace" font-size="9" letter-spacing=".5">SOURCE STILL IN VIEW</text>
+<!-- output record -->
+<rect x="960" y="91" width="174" height="174" fill="#263C34"/>
+<text x="979" y="120" fill="#AFC8BA" font-family="monospace" font-size="10" letter-spacing="1">VERIFIED RECORD</text>
+<text x="979" y="150" fill="#F1EEE3" font-family="monospace" font-size="10">name</text>
+<text x="1098" y="150" fill="#91B7A8" font-family="monospace" font-size="10" text-anchor="end">READY</text>
+<path d="M979 158H1115" stroke="#53685D"/>
+<text x="979" y="180" fill="#F1EEE3" font-family="monospace" font-size="10">date</text>
+<text x="1098" y="180" fill="#91B7A8" font-family="monospace" font-size="10" text-anchor="end">READY</text>
+<path d="M979 188H1115" stroke="#53685D"/>
+<text x="979" y="210" fill="#F1EEE3" font-family="monospace" font-size="10">amount</text>
+<text x="1098" y="210" fill="#D9A579" font-family="monospace" font-size="10" text-anchor="end">REVIEWED</text>
+<path d="M979 219H1115" stroke="#53685D"/>
+<text x="979" y="245" fill="#AFC8BA" font-family="monospace" font-size="9">TRACEABLE · NO GUESSING</text>
+<!-- signals move only along the workflow -->
+<path d="M640 174H713M903 174H953" fill="none" stroke="#708A7C" stroke-width="1.5" stroke-dasharray="4 6">
+  <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.4s" repeatCount="indefinite"/>
+</path>
+<circle r="4" fill="#D2764E">
+  <animateMotion dur="2.2s" repeatCount="indefinite" path="M644 174H713"/>
+</circle>
+<circle r="4" fill="#477C6D">
+  <animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite" path="M905 174H953"/>
+</circle>
+<text x="486" y="288" fill="#53655C" font-family="monospace" font-size="9" letter-spacing=".5">SOURCE CONTEXT KEPT</text>
+<text x="730" y="288" fill="#53655C" font-family="monospace" font-size="9" letter-spacing=".5">UNCERTAIN FIELDS FLAGGED</text>
+<text x="973" y="288" fill="#53655C" font-family="monospace" font-size="9" letter-spacing=".5">HUMAN DECISIONS VISIBLE</text>
 </svg>

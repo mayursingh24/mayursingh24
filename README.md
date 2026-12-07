@@ -19,15 +19,12 @@ A document analysis app that turns uploaded study material into summaries, quest
 ### [MyDukaan](https://github.com/mayursingh24/MyDukaan)
 A retail management project for local shops, covering billing, inventory, and customer management.
 
-## GitHub activity
+## Live GitHub metrics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mayursingh24&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayursingh24&layout=compact&hide_border=true&langs_count=6" alt="Most used languages" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayursingh24&hide_border=true&area=true" alt="Contribution activity graph" />
+<p>
+  <a href="https://github.com/mayursingh24/MediLens-AI"><img src="https://img.shields.io/github/stars/mayursingh24/MediLens-AI?style=flat&label=MediLens%20AI" alt="MediLens AI stars" /></a>
+  <a href="https://github.com/mayursingh24/NOTELENSE-AI"><img src="https://img.shields.io/github/stars/mayursingh24/NOTELENSE-AI?style=flat&label=NoteLense%20AI" alt="NoteLense AI stars" /></a>
+  <img src="https://img.shields.io/github/followers/mayursingh24?style=flat&label=Followers" alt="GitHub followers" />
 </p>
 
 ## Skills

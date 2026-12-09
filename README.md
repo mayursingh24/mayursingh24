@@ -1,65 +1,75 @@
 <div align="center">
 
-# MAYUR SINGH
+<img src="https://readme-typing-svg.demolab.com?font=Bangers&size=34&pause=900&color=FFD43B&center=true&vCenter=true&width=650&lines=POW%21+MAYUR+BUILDS+WITH+AI%2FML;ZAP%21+PYTHON+%26+FLASK+BACKENDS;NEXT+ISSUE%3A+YOUR+TEAM%3F" alt="Animated comic headline: Mayur builds with AI and Python" />
 
-### BUILD LOG · ISSUE #01
+### MAYUR SINGH · ISSUE #01
 
-**B.Tech CSE (AI/ML) student · Python/Flask backend developer**
+<img src="https://mayursingh.xyz/gallery/images/photo3-profile.jpg" alt="Mayur Singh" width="190" />
 
-Building AI-powered products, practical ML tools, and backend systems.
+**B.Tech AI & ML student · Python, Flask & Django developer**
+
+B.Tech student at SRMCEM, Lucknow. I build practical web apps and applied AI/ML projects.
 
 [Portfolio](https://mayursingh.xyz) · [LinkedIn](https://linkedin.com/in/mayursingh24) · [Email](mailto:mayur4singhhh@gmail.com) · [GitHub](https://github.com/mayursingh24)
 
-<img src="https://raw.githubusercontent.com/mayursingh24/mayursingh24/main/build-log-issue-01.svg" alt="Build Log issue one: comic panels for MediLens AI, NoteLense AI, and MyDukaan" width="100%" />
+<img src="https://raw.githubusercontent.com/mayursingh24/mayursingh24/main/build-log-issue-01.svg" alt="Comic panels featuring Mayur's three projects" width="100%" />
 
-*Three builds. One story: making useful things.*
+### 💥 POW! · 📚 ZAP! · 🛒 KA-CHING!
 
 </div>
 
-## The creator
+## 🎞️ Scenes from my world
+
+<p align="center">
+  <a href="https://mayursingh.xyz/gallery"><img src="https://mayursingh.xyz/gallery/images/photo1-notelense.jpg" alt="Mayur's NoteLense AI project presentation team" width="31%" /></a>
+  <a href="https://mayursingh.xyz/gallery"><img src="https://mayursingh.xyz/gallery/images/photo2-sih.jpg" alt="Sentinel AI team presenting at Smart India Hackathon" width="31%" /></a>
+  <a href="https://mayursingh.xyz/gallery"><img src="https://mayursingh.xyz/gallery/images/photo5-stage.jpg" alt="Mayur on stage anchoring" width="31%" /></a>
+</p>
+
+*Real photos from [my portfolio gallery](https://mayursingh.xyz/gallery).*
+
+## 🦸 The hero card
 
 📍 Lucknow, India · Open to **AI/ML and Python backend internships**
 
-I work on model and API integration, data-backed workflows, and Python/Flask services. I care about making useful features work reliably from input to output.
+I work on model and API integration, data-backed workflows, and backend services. At college, I’m a Google Student Ambassador and AlgoZenith coordinator. My team placed **Top 1 in the SIH internal rounds** with Sentinel AI.
 
-## The toolkit
+## 🧰 My gear
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=mayursingh24&theme=satan" alt="Mayur Singh's GitHub languages and tools" />
 </p>
 
-## Case files
+## 📖 The case files
 
-### Chapter 01 · MediLens AI
+### 💊 Chapter 01 · MediLens AI
 
-> A prescription comes in. AI helps structure it. A human stays in the loop.
+> Prescription in. Useful details out. A human keeps the final say.
 
-An AI-assisted healthcare workflow for prescription information, with human review built in.
+AI-assisted prescription information workflow with human review.
 
 **Python · Flask · MySQL · Gemini API · OCR**  
-[Open the repository](https://github.com/mayursingh24/MediLens-AI) · [Try the live demo](https://medilens-ai-production-d76e.up.railway.app/)
+[Repository](https://github.com/mayursingh24/MediLens-AI) · [Live demo](https://medilens-ai-production-d76e.up.railway.app/)
 
-### Chapter 02 · NoteLense AI
+### 📚 Chapter 02 · NoteLense AI
 
-> Turn study material into something you can actually revise.
+> Turn class notes into summaries, questions, and revision material.
 
-A study companion for summaries, questions, and revision resources. I led development with the team.
+A study companion. I led development with the team.
 
 **Python · Flask · MySQL · Gemini API**  
-[Open the repository](https://github.com/mayursingh24/NOTELENSE-AI) · [Try the live demo](https://notelense-ai-production.up.railway.app/)
+[Repository](https://github.com/mayursingh24/NOTELENSE-AI) · [Live demo](https://notelense-ai-production.up.railway.app/)
 
-### Chapter 03 · MyDukaan
+### 🛒 Chapter 03 · MyDukaan
 
-> Billing, inventory, customers: the neighborhood shop's daily toolkit.
+> The neighborhood shop gets billing, inventory, and customer records in one place.
 
-A retail management app for local shops, covering billing, inventory, and customer records.
+A retail management app for local shops.
 
-[Open the repository](https://github.com/mayursingh24/MyDukaan) · [Try the live demo](https://mydukaan-eta.vercel.app/)
+[Repository](https://github.com/mayursingh24/MyDukaan) · [Live demo](https://mydukaan-eta.vercel.app/)
 
-## Meanwhile, on GitHub…
+## ⚡ In the next issue…
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=mayursingh24&theme=satan" alt="Mayur Singh's GitHub contribution activity" />
-</p>
+<p align="center"><img src="https://www.gitskins.com/api/section/heatmap?username=mayursingh24&theme=satan" alt="Mayur Singh's GitHub contribution activity" /></p>
 
-<p align="center"><sub>Comic cover illustrated for this profile · Stats cards by <a href="https://www.gitskins.com/readme-generator">GitSkins</a>.</sub></p>
+<div align="center"> <sub>Comic profile art · Photo gallery and live animated headline from <a href="https://mayursingh.xyz">mayursingh.xyz</a> · GitHub cards by GitSkins</sub> </div>

@@ -43,8 +43,8 @@
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/mayursingh24/Panchayat">
-        <img src="./assets/card-panchayat.svg" alt="Panchayat" width="100%" />
+      <a href="https://draculaclub.sbs">
+        <img src="./assets/card-dracula.svg" alt="DRACULA SRMCEM Website" width="100%" />
       </a>
     </td>
   </tr>

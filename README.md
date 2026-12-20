@@ -1,7 +1,7 @@
-<div align="center">
+﻿<div align="center">
 
 <a href="https://mayursingh.xyz">
-  <img src="./assets/comic-hero-profile-v5.svg" alt="Mayur Singh — Python, Flask & Django Backend Developer | AI/ML Projects | Open to Jobs and Internships" width="100%" />
+  <img src="./assets/comic-hero-profile-v6.svg" alt="Mayur Singh â€” Python, Flask & Django Backend Developer | AI/ML Projects | Open to Jobs and Internships" width="100%" />
 </a>
 
 <br/><br/>
@@ -27,24 +27,24 @@
   <tr>
     <td width="50%">
       <a href="https://github.com/mayursingh24/MediLens-AI">
-        <img src="./assets/card-medilens.svg" alt="MediLens AI — Python and Flask project for AI-assisted medical document analysis" width="100%" />
+        <img src="./assets/card-medilens.svg" alt="MediLens AI â€” Python and Flask project for AI-assisted medical document analysis" width="100%" />
       </a>
     </td>
     <td width="50%">
       <a href="https://github.com/mayursingh24/NOTELENSE-AI">
-        <img src="./assets/card-notelense.svg" alt="NoteLense AI — Python and Flask project for AI-powered content and note analysis" width="100%" />
+        <img src="./assets/card-notelense.svg" alt="NoteLense AI â€” Python and Flask project for AI-powered content and note analysis" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/mayursingh24/MyDukaan">
-        <img src="./assets/card-mydukaan.svg" alt="MyDukaan — Python e-commerce project" width="100%" />
+        <img src="./assets/card-mydukaan.svg" alt="MyDukaan â€” Python e-commerce project" width="100%" />
       </a>
     </td>
     <td width="50%">
       <a href="https://draculaclub.sbs">
-        <img src="./assets/card-dracula.svg" alt="DRACULA SRMCEM — website project built for a student organization" width="100%" />
+        <img src="./assets/card-dracula.svg" alt="DRACULA SRMCEM â€” website project built for a student organization" width="100%" />
       </a>
     </td>
   </tr>

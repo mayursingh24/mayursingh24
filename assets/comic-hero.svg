@@ -63,7 +63,7 @@
   <!-- Top Left Pink Pill -->
   <rect x="70" y="66" width="224" height="34" rx="17" fill="#1b1b2f" transform="translate(3,3)" />
   <rect x="70" y="66" width="224" height="34" rx="17" fill="#ff6b9d" stroke="#1b1b2f" stroke-width="3" />
-  <text x="182" y="88" text-anchor="middle" font-size="14" fill="#ffffff" class="body-font">B.Tech AI &amp; ML · SRMCEM</text>
+  <text x="182" y="88" text-anchor="middle" font-size="14" fill="#ffffff" class="body-font">B.Tech AI &amp; ML Â· SRMCEM</text>
 
   <!-- Comic Name -->
   <text x="73" y="171" font-size="68" fill="#1b1b2f" class="title-font" letter-spacing="2">MAYUR SINGH</text>
@@ -73,8 +73,8 @@
   <text x="70" y="210" font-size="24" fill="#1b1b2f" class="title-font" letter-spacing="0.8">Python, Flask &amp; Django Developer</text>
 
   <!-- Bio Lines -->
-  <text x="70" y="246" font-size="15.5" fill="#334155" class="sub-font">SIH 2026 Internal Top 1 · Google Student Ambassador</text>
-  <text x="70" y="270" font-size="15.5" fill="#334155" class="sub-font">Coordinator @ AlgoZenith · NoteLense AI · MediLens AI</text>
+  <text x="70" y="246" font-size="15.5" fill="#334155" class="sub-font">SIH 2026 Internal Top 1 Â· Google Student Ambassador</text>
+  <text x="70" y="270" font-size="15.5" fill="#334155" class="sub-font">Coordinator @ AlgoZenith Â· NoteLense AI Â· MediLens AI</text>
 
   <!-- Bottom Pills -->
   <g>
@@ -106,7 +106,7 @@
   <g class="bubble">
     <rect x="556" y="348" width="84" height="32" rx="14" fill="#1b1b2f" transform="translate(2,2)" />
     <rect x="556" y="348" width="84" height="32" rx="14" fill="#ffffff" stroke="#1b1b2f" stroke-width="3" />
-    <text x="598" y="369" text-anchor="middle" font-size="14" fill="#1b1b2f" class="body-font">Hi! 👋</text>
+    <text x="598" y="369" text-anchor="middle" font-size="14" fill="#1b1b2f" class="body-font">Hi! ðŸ‘‹</text>
   </g>
   <polygon class="star" points="588,74 592,84 602,88 592,92 588,102 584,92 574,88 584,84" fill="#ffd93d" stroke="#1b1b2f" stroke-width="2" />
 </svg>

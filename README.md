@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://mayursingh.xyz">
-  <img src="./assets/comic-hero.svg" alt="Mayur Singh — Python, Flask & Django Developer" width="100%" />
+  <img src="./assets/comic-hero.svg" alt="Mayur Singh — Python, Flask & Django Backend Developer | AI/ML Projects | Open to Jobs and Internships" width="100%" />
 </a>
 
 <br/><br/>
@@ -15,8 +15,8 @@
 <a href="mailto:Mayur4singhhh@gmail.com">
   <img src="https://img.shields.io/badge/Email-Mayur4singhhh@gmail.com-ff6b9d?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" />
 </a>
-<a href="https://www.instagram.com/_mayur.x24">
-  <img src="https://img.shields.io/badge/Instagram-@__mayur.x24-a78bfa?style=for-the-badge&logo=instagram&logoColor=ffffff" alt="Instagram" />
+<a href="https://mayursingh.xyz">
+  <img src="https://img.shields.io/badge/Open_for-Jobs_%26_Internships-a78bfa?style=for-the-badge&logo=target&logoColor=ffffff" alt="Open to Jobs and Internships" />
 </a>
 
 </div>
@@ -27,24 +27,24 @@
   <tr>
     <td width="50%">
       <a href="https://github.com/mayursingh24/MediLens-AI">
-        <img src="./assets/card-medilens.svg" alt="MediLens AI" width="100%" />
+        <img src="./assets/card-medilens.svg" alt="MediLens AI — Python and Flask project for AI-assisted medical document analysis" width="100%" />
       </a>
     </td>
     <td width="50%">
       <a href="https://github.com/mayursingh24/NOTELENSE-AI">
-        <img src="./assets/card-notelense.svg" alt="NoteLense AI" width="100%" />
+        <img src="./assets/card-notelense.svg" alt="NoteLense AI — Python and Flask project for AI-powered content and note analysis" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/mayursingh24/MyDukaan">
-        <img src="./assets/card-mydukaan.svg" alt="MyDukaan" width="100%" />
+        <img src="./assets/card-mydukaan.svg" alt="MyDukaan — Python e-commerce project" width="100%" />
       </a>
     </td>
     <td width="50%">
       <a href="https://draculaclub.sbs">
-        <img src="./assets/card-dracula.svg" alt="DRACULA SRMCEM Website" width="100%" />
+        <img src="./assets/card-dracula.svg" alt="DRACULA SRMCEM — website project built for a student organization" width="100%" />
       </a>
     </td>
   </tr>
@@ -56,6 +56,6 @@
   <img src="./assets/comic-stack.svg" alt="Stack & Tools" width="100%" />
   <br/><br/>
   <a href="https://github.com/mayursingh24?tab=repositories">
-    <img src="https://img.shields.io/badge/Browse_All_Repositories-mayursingh24-1b1b2f?style=for-the-badge&logo=github&logoColor=ffd93d" alt="Browse All Repositories" />
+    <img src="https://img.shields.io/badge/View_All_Projects-mayursingh24-1b1b2f?style=for-the-badge&logo=github&logoColor=ffd93d" alt="View All GitHub Projects" />
   </a>
 </div>

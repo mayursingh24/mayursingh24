@@ -1,7 +1,7 @@
-﻿<div align="center">
+<div align="center">
 
 <a href="https://mayursingh.xyz">
-  <img src="./assets/comic-hero-profile-v6.svg" alt="Mayur Singh â€” Python, Flask & Django Backend Developer | AI/ML Projects | Open to Jobs and Internships" width="100%" />
+  <img src="./assets/comic-hero-profile-v7.svg" alt="Mayur Singh â€” Python, Flask & Django Backend Developer | AI/ML Projects | Open to Jobs and Internships" width="100%" />
 </a>
 
 <br/><br/>

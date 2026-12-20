@@ -106,7 +106,7 @@
   <g class="bubble">
     <rect x="556" y="348" width="84" height="32" rx="14" fill="#1b1b2f" transform="translate(2,2)" />
     <rect x="556" y="348" width="84" height="32" rx="14" fill="#ffffff" stroke="#1b1b2f" stroke-width="3" />
-    <text x="598" y="369" text-anchor="middle" font-size="14" fill="#1b1b2f" class="body-font">Hi! ðŸ‘‹</text>
+    <text x="598" y="369" text-anchor="middle" font-size="14" fill="#1b1b2f" class="body-font">Hi!</text>
   </g>
   <polygon class="star" points="588,74 592,84 602,88 592,92 588,102 584,92 574,88 584,84" fill="#ffd93d" stroke="#1b1b2f" stroke-width="2" />
 </svg>

@@ -22,8 +22,8 @@
     <text x="365" y="33" text-anchor="middle" font-size="12" fill="#ffffff" class="b">TEAM LEAD</text>
   </g>
 
-  <text x="24" y="88" font-size="14.5" fill="#1b1b2f" class="s">Turns study notes into summaries, revision</text>
-  <text x="24" y="110" font-size="14.5" fill="#1b1b2f" class="s">material, and MCQs. Led backend &amp; AI flow.</text>
+  <text x="24" y="88" font-size="14.5" fill="#1b1b2f" class="s">Turns study notes into summaries, MCQs,</text>
+  <text x="24" y="110" font-size="14.5" fill="#1b1b2f" class="s">flashcards, and exam-ready study material.</text>
 
   <rect x="24" y="138" width="68" height="28" rx="10" fill="#ffd93d" stroke="#1b1b2f" stroke-width="2.5" />
   <text x="58" y="157" text-anchor="middle" font-size="12" fill="#1b1b2f" class="b">Python</text>

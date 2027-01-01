@@ -13,6 +13,7 @@ Maintained by Mayur Singh (`mayursingh24`) to track 100 consecutive days of mean
 | Day | Date | Repository | Category | Summary | Commit | PR |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2027-01-01 | [mayursingh24/MediLens-AI](https://github.com/mayursingh24/MediLens-AI) | Security Fix / Bug Fix / Testing | Fixed cross-tenant IDOR in medication dose logging, open redirects, rate-limiter memory leak, exception leakage, and path-traversal prefix bypass; added 18 tests (48/48 passing) | `3fbae55` | [#1](https://github.com/mayursingh24/MediLens-AI/pull/1) (Merged) |
+| 1 | 2027-01-01 | [mayursingh24/MediLens-AI](https://github.com/mayursingh24/MediLens-AI) | Bug Fix / Safety Refactor / Testing | Unified frequency parsing in stdlib `frequency_parser.py`; fixed QID down-scheduling, substring false positives, PRN/EOD/conditional leaks, slash-fraction (`1/2-0-1/2`) misparse, and evening/fractional `display_frequency`; added 86 unit tests + 4 regression tests | `6fe2554` | [#2](https://github.com/mayursingh24/MediLens-AI/pull/2) (Merged) |
 
 ---
 
@@ -54,6 +55,41 @@ Maintained by Mayur Singh (`mayursingh24`) to track 100 consecutive days of mean
   - `PYTHONPATH=. /tmp/medilens-venv/bin/pytest -v tests` -> **48 passed, 0 failed** (30 existing + 18 new tests, 0 new warnings).
 - **Commit Hash:** `3fbae55` (`3fbae5579a0dc2e54b33fc25ea9ea41ff2c1abdc`), merged via `11efc46`
 - **Pull Request URL:** https://github.com/mayursingh24/MediLens-AI/pull/1 (Merged)
+
+### Day 1b / 100 — 2027-01-01 (Frequency Parser Safety Refactor)
+
+- **Day Number:** 1 (second merged contribution)
+- **Date:** 2027-01-01 (IST / UTC)
+- **Repository Name:** `mayursingh24/MediLens-AI`
+- **Repository URL:** https://github.com/mayursingh24/MediLens-AI
+- **Branch:** `fix/frequency-parser-safety` (merged & deleted)
+- **Technology Used:** Python 3.12, Regex, pytest
+- **Contribution Category:** Bug Fix / Safety Refactor / Unit Testing
+- **Problem Identified:**
+  1. `app/services/medication/schedule_service.py` checked `"1-1-1"` before `"1-1-1-1"`, silently down-scheduling QID (4x/day) prescriptions to TDS (3x/day) and dropping the evening dose.
+  2. Space-stripped substring matching (`"od" in freq`, `"hs" in freq`, `"0-0-1" in freq`, `"1-0-1" in freq`) caused false-positive schedules on prose (`"after food"` -> morning, `"for 3 months"` -> night), truncated 4-part patterns (`"1-0-0-1"` -> night only; `"1-0-1-0"` -> morning + night), and dropped `"1-1-0"`, `"0-1-1"`, and `"0-0-1-0"`.
+  3. `app/utils/json_parser.py` duplicated regex frequency parsing and allowed calendar dates (`"2026-10-01"`), 5-part strings (`"1-0-1-0-1"`), PRN/SOS text, `EOD` / `every other day`, conditional symptom triggers (`"1-0-1 if fever"`), and non-daily regimens (`"twice weekly"`) to match daily circadian slots.
+  4. Slash-fraction edge case: `"1/2-0-1/2"` could partially match `"2-0-1"` unless `/` is excluded from numeric boundaries.
+  5. `Medicine.display_frequency` in `app/models/medicine.py` omitted `effective_evening` and truncated fractional doses with `int(...)` (rendering `(0, 0, 1, 0)` and `(0.5, 0, 0, 0.5)` as `"0-0-0"`).
+- **Changes Implemented:**
+  - Created stdlib-only `app/utils/frequency_parser.py` with `parse_frequency_pattern`, `parse_explicit_slots_from_frequency`, `format_slot_frequency`, and `format_dose_number`.
+  - Refactored `app/utils/json_parser.py` and `app/services/medication/schedule_service.py` to delegate to the shared parser.
+  - Updated `Medicine.display_frequency` in `app/models/medicine.py` to preserve evening (`M-A-E-N` when evening > 0) and fractional doses.
+  - Added 86 parametrized unit tests in `tests/test_frequency_parser.py` and 4 regression tests in `tests/test_schedule.py` (rebased cleanly onto PR #1 keeping all tests).
+- **Files Modified / Added:**
+  - `app/utils/frequency_parser.py` (added)
+  - `app/utils/json_parser.py` (modified)
+  - `app/services/medication/schedule_service.py` (modified)
+  - `app/models/medicine.py` (modified)
+  - `tests/test_frequency_parser.py` (added)
+  - `tests/test_schedule.py` (modified)
+- **Tests Performed:**
+  - `pytest tests/test_frequency_parser.py -q` -> **86 passed in 0.14s** (post-rebase).
+  - `python3 -m py_compile` on all 6 touched files -> **OK**.
+  - `ruff check --select F,B` on `app/utils/frequency_parser.py` and `tests/test_frequency_parser.py` -> **All checks passed**.
+  - Scratch in-memory stub smoke tests verifying `json_parser.parse_and_validate_gemini_prescription` and `schedule_service.generate_schedules_for_medicine` -> **passed**.
+- **Commit Hash:** `6fe2554` (squash-merged PR #2)
+- **Pull Request URL:** https://github.com/mayursingh24/MediLens-AI/pull/2 (Merged)
 
 ---
 

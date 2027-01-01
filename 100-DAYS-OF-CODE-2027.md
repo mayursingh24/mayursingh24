@@ -12,7 +12,7 @@ Maintained by Mayur Singh (`mayursingh24`) to track 100 consecutive days of mean
 
 | Day | Date | Repository | Category | Summary | Commit | PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2027-01-01 | [mayursingh24/MediLens-AI](https://github.com/mayursingh24/MediLens-AI) | Security Fix / Bug Fix / Testing | Fixed cross-tenant IDOR in medication dose logging, open redirects, rate-limiter memory leak, exception leakage, and path-traversal prefix bypass; added 18 tests (48/48 passing) | `3fbae55` | [#1](https://github.com/mayursingh24/MediLens-AI/pull/1) |
+| 1 | 2027-01-01 | [mayursingh24/MediLens-AI](https://github.com/mayursingh24/MediLens-AI) | Security Fix / Bug Fix / Testing | Fixed cross-tenant IDOR in medication dose logging, open redirects, rate-limiter memory leak, exception leakage, and path-traversal prefix bypass; added 18 tests (48/48 passing) | `3fbae55` | [#1](https://github.com/mayursingh24/MediLens-AI/pull/1) (Merged) |
 
 ---
 
@@ -52,8 +52,8 @@ Maintained by Mayur Singh (`mayursingh24`) to track 100 consecutive days of mean
 - **Tests Performed:**
   - Isolated Python 3.12 virtualenv (`Flask`, `Flask-SQLAlchemy`, `Flask-Migrate`, `Flask-CORS`, `PyMySQL`, `python-dotenv`, `Werkzeug`, `requests`, `pytest`, `cryptography`, `Pillow`, `pdf2image`, `pytesseract`, `opencv-python-headless`, `google-genai`):
   - `PYTHONPATH=. /tmp/medilens-venv/bin/pytest -v tests` -> **48 passed, 0 failed** (30 existing + 18 new tests, 0 new warnings).
-- **Commit Hash:** `3fbae55` (`3fbae5579a0dc2e54b33fc25ea9ea41ff2c1abdc`)
-- **Pull Request URL:** https://github.com/mayursingh24/MediLens-AI/pull/1
+- **Commit Hash:** `3fbae55` (`3fbae5579a0dc2e54b33fc25ea9ea41ff2c1abdc`), merged via `11efc46`
+- **Pull Request URL:** https://github.com/mayursingh24/MediLens-AI/pull/1 (Merged)
 
 ---
 
